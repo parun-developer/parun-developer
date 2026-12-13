@@ -1,4 +1,7 @@
-## Hi there 👋
+Hi, I am Arun Kumar
+App & Website Developer from Dubai, UAE
+I help Shops, Restaurants, Salons to go online with App & Website
+Contact me for your project
 
 <!--
 **parun-developer/parun-developer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
